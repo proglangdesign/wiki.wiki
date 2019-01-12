@@ -1,6 +1,6 @@
 Make sure your programming language is well-rounded by performing some of these tasks in your PL.
 
-Starting
+## Starting
 * Sum ASCII numbers from a file or stdin
 * Operations on lines in a file or stdin:
   * Count
@@ -23,5 +23,5 @@ Starting
   * Calculate [GCD](https://en.wikipedia.org/wiki/Greatest_common_divisor#Using_Euclid's_algorithm)
   * [Exponentiation by squaring](https://en.wikipedia.org/wiki/Exponentiation_by_squaring)
 
-Intermediate
+## Intermediate
 * Game of Life
