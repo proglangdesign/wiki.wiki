@@ -1,5 +1,5 @@
-# Code of conduct
-## Inclusion statement
+# Rules
+## Please don't be a jerk.
 
 This community brings together people from all over the world
 interested in exploring the nature of programming languages.
@@ -7,8 +7,9 @@ We have many different backgrounds and past experiences,
 and these differences are valuable, helping us find solutions
 that weren’t apparent if we were working alone.
 
-We are committed to providing a safe and friendly environment for anyone,
-regardless of level of experience, gender identity and expression,
+Political nonsense has no place in a programming language design community.
+Discrimination is unwelcome here, whether it's on the basis of
+level of experience, gender identity and expression,
 sexual orientation, disability, personal appearance, body size, race, ethnicity,
 age, religion, nationality, relationship status
 or any other similar characteristic.
