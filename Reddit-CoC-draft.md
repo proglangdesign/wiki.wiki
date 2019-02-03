@@ -52,4 +52,4 @@ Please take up issues in private (e.g. modmail) first,
 as to avoid unnecessary drama or controversy.
 
 The moderators are not exempt from these rules.
-In the event of moderator abuse, please contact another moderator, or /u/slavfox.
+In the event of moderator abuse, please contact another moderator, such as /u/slavfox.
